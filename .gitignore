@@ -1,0 +1,8 @@
+.venv/
+building_llms/
+__pycache__/
+.ipynb_checkpoints/
+
+# Local source material and extracted training corpus
+telecom_books/
+telco-corpus.txt
