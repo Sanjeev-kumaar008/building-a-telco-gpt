@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "jupyter>=1.1.1",
+    "matplotlib>=3.11.2",
     "pymupdf4llm>=2.2",
     "rapidocr-onnxruntime>=1.4.4",
     "tiktoken>=0.14.0",
