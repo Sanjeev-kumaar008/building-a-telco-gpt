@@ -6,3 +6,4 @@ __pycache__/
 # Local source material and extracted training corpus
 telecom_books/
 telco-corpus.txt
+data/token-shards/
